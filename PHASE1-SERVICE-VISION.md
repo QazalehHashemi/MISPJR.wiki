@@ -28,8 +28,8 @@ https://corporatefinanceinstitute.com/resources/knowledge/finance/stakeholder/
 
 ![](https://s4.uupload.ir/files/sv1_4dip.png)
 
-
 حال به شرح این دسته بندی‌ها طبق کسب و کار خودمان می‌پردازیم.
+
 ![](https://s4.uupload.ir/files/sv2_gyy4.png)
 
 حوزه ارزش ذینفعان	توضیحات
