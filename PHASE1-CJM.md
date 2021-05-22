@@ -1,8 +1,6 @@
 # Customer Journey Mapping
 
-![](https://s4.uupload.ir/files/cjm-1_nef0.png)
-![](https://s4.uupload.ir/files/cjm-2_5h8.png)
-![](https://s4.uupload.ir/files/cjm-3_jzdf.png)
+![](https://s19.picofile.com/file/8434367742/Customer_Journey_Mapping.png)
 
 ## Consideration
 
