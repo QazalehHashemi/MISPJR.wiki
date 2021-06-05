@@ -5,7 +5,7 @@
 اسکرین شات انتهای اسپرینت به شرح زیر است:
 ![](https://s4.uupload.ir/files/pic_hju.png)
 
-Burn Down Chart
+## Burn Down Chart
 
 ![](https://s4.uupload.ir/files/picture_u0qq.png)
 
