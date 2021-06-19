@@ -11,3 +11,5 @@
 
 
 ## Burn down chart برای اسپرینت سوم
+
+![](https://s4.uupload.ir/files/picture1_klc2.png)
