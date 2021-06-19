@@ -6,6 +6,9 @@
 
 ![](https://s4.uupload.ir/files/picture_mlhq.png)
 
+
+![](https://s4.uupload.ir/files/table_and_food_reservation_nvhf.png)
+
 ## فرآیند خدمت دهی به مشتری در رستوران
 شامل تمامی فعالیت‌ها از لحظه ورود مشتری به رستوران تا دریافت غذا توسط مشتری و اتمام سرویس دهی است.
 ## فرآیند طی شده توسط پذیرش رستوران
